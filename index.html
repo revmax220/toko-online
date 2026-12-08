@@ -2,140 +2,76 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kopi Tanjung – Biji Kopi Sangrai Segar</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kopi Tanjung</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- HEADER -->
-  <header class="header">
-    <a href="#atas" class="logo">Kopi Tanjung</a>
-
-    <input type="checkbox" id="menu-toggle" class="menu-toggle">
-    <label for="menu-toggle" class="menu-button" aria-label="Buka menu">Menu</label>
-
-    <nav class="nav">
+  <!-- Header -->
+  <header>
+    <h1 class="logo">Kopi Tanjung</h1>
+    <nav>
+      <a href="#beranda">Beranda</a>
       <a href="#produk">Produk</a>
-      <a href="#keunggulan">Keunggulan</a>
       <a href="#kontak">Kontak</a>
-      <a href="https://wa.me/6281234567890" class="btn btn-small">Pesan via WhatsApp</a>
     </nav>
   </header>
 
-  <main id="atas">
+  <!-- Banner -->
+  <section class="banner" id="beranda">
+    <h2>Biji Kopi Segar Setiap Hari</h2>
+    <p>Kopi pilihan dari petani lokal, disangrai langsung saat dipesan.</p>
+    <a href="#produk" class="tombol">Belanja Sekarang</a>
+  </section>
 
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-text">
-        <h1>Kopi disangrai minggu ini, sampai ke rumah minggu ini.</h1>
-        <p>Biji kopi pilihan dari petani Jawa, Sumatra, dan Flores. Setiap kemasan mencantumkan tanggal sangrai, jadi Anda tahu seberapa segar kopinya.</p>
-        <a href="#produk" class="btn">Lihat produk</a>
+  <!-- Daftar Produk -->
+  <section class="produk-section" id="produk">
+    <h2>Produk Kami</h2>
+
+    <div class="daftar-produk">
+
+      <div class="produk">
+        <div class="gambar">Foto produk</div>
+        <h3>Arabika Ijen</h3>
+        <p>Rasa asam lembut dengan aroma jeruk.</p>
+        <p class="harga">Rp 85.000</p>
+        <a href="https://wa.me/6281234567890" class="tombol">Beli</a>
       </div>
-      <div class="hero-card" aria-hidden="true">
-        <span class="hero-card-label">Disangrai</span>
-        <strong>Setiap Senin &amp; Kamis</strong>
-        <span class="hero-card-note">Pesanan sebelum pukul 14.00 dikirim hari yang sama.</span>
+
+      <div class="produk">
+        <div class="gambar">Foto produk</div>
+        <h3>Mandailing</h3>
+        <p>Rasa cokelat pekat dan body tebal.</p>
+        <p class="harga">Rp 78.000</p>
+        <a href="https://wa.me/6281234567890" class="tombol">Beli</a>
       </div>
-    </section>
 
-    <!-- PRODUK -->
-    <section class="section" id="produk">
-      <h2>Pilih kopi Anda</h2>
-      <p class="section-intro">Semua harga untuk kemasan 250 gram. Pilih giling halus, sedang, atau kasar saat memesan.</p>
-
-      <div class="product-grid">
-
-        <article class="product">
-          <!-- Ganti div di bawah dengan: <img src="gambar/ijen.jpg" alt="Kopi Arabika Ijen"> -->
-          <div class="product-img img-1">Foto produk</div>
-          <div class="product-body">
-            <span class="roast-date">Sangrai: 7 Des 2026</span>
-            <h3>Arabika Ijen</h3>
-            <p>Asam lembut, aroma jeruk, manis di akhir.</p>
-            <div class="product-footer">
-              <span class="price">Rp 85.000</span>
-              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Arabika%20Ijen" class="btn btn-small">Pesan</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="product">
-          <div class="product-img img-2">Foto produk</div>
-          <div class="product-body">
-            <span class="roast-date">Sangrai: 7 Des 2026</span>
-            <h3>Mandailing</h3>
-            <p>Body tebal, rasa cokelat pekat, pahit seimbang.</p>
-            <div class="product-footer">
-              <span class="price">Rp 78.000</span>
-              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Mandailing" class="btn btn-small">Pesan</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="product">
-          <div class="product-img img-3">Foto produk</div>
-          <div class="product-body">
-            <span class="roast-date">Sangrai: 4 Des 2026</span>
-            <h3>Flores Bajawa</h3>
-            <p>Aroma rempah dan kayu manis, cocok untuk susu.</p>
-            <div class="product-footer">
-              <span class="price">Rp 82.000</span>
-              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Flores%20Bajawa" class="btn btn-small">Pesan</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="product">
-          <div class="product-img img-4">Foto produk</div>
-          <div class="product-body">
-            <span class="roast-date">Sangrai: 4 Des 2026</span>
-            <h3>Robusta Temanggung</h3>
-            <p>Kuat dan berani, crema tebal untuk espresso.</p>
-            <div class="product-footer">
-              <span class="price">Rp 60.000</span>
-              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Robusta%20Temanggung" class="btn btn-small">Pesan</a>
-            </div>
-          </div>
-        </article>
-
+      <div class="produk">
+        <div class="gambar">Foto produk</div>
+        <h3>Flores Bajawa</h3>
+        <p>Aroma rempah, cocok dicampur susu.</p>
+        <p class="harga">Rp 82.000</p>
+        <a href="https://wa.me/6281234567890" class="tombol">Beli</a>
       </div>
-    </section>
 
-    <!-- KEUNGGULAN -->
-    <section class="section benefits" id="keunggulan">
-      <h2>Kenapa belanja di sini</h2>
-      <dl class="benefit-list">
-        <div>
-          <dt>Tanggal sangrai di setiap kemasan</dt>
-          <dd>Kopi terbaik diminum 3–21 hari setelah disangrai. Kami tidak menyimpan stok lama.</dd>
-        </div>
-        <div>
-          <dt>Pengiriman ke seluruh Indonesia</dt>
-          <dd>Dikirim dengan kemasan berkatup agar aroma tetap terjaga selama perjalanan.</dd>
-        </div>
-        <div>
-          <dt>Ganti rugi jika tidak cocok</dt>
-          <dd>Kopi tidak sesuai selera? Hubungi kami dalam 7 hari, kami carikan penggantinya.</dd>
-        </div>
-      </dl>
-    </section>
+      <div class="produk">
+        <div class="gambar">Foto produk</div>
+        <h3>Robusta Temanggung</h3>
+        <p>Rasa kuat dan pahit, cocok untuk espresso.</p>
+        <p class="harga">Rp 60.000</p>
+        <a href="https://wa.me/6281234567890" class="tombol">Beli</a>
+      </div>
 
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="footer" id="kontak">
-    <div>
-      <strong>Kopi Tanjung</strong>
-      <p>Jl. Contoh No. 12, Surabaya</p>
     </div>
-    <div>
-      <p>WhatsApp: <a href="https://wa.me/6281234567890">0812-3456-7890</a></p>
-      <p>Email: <a href="mailto:halo@kopitanjung.id">halo@kopitanjung.id</a></p>
-    </div>
+  </section>
+
+  <!-- Kontak -->
+  <footer id="kontak">
+    <h2>Hubungi Kami</h2>
+    <p>Alamat: Jl. Contoh No. 12, Surabaya</p>
+    <p>WhatsApp: 0812-3456-7890</p>
+    <p>Email: halo@kopitanjung.id</p>
     <p class="copyright">&copy; 2026 Kopi Tanjung</p>
   </footer>
 
