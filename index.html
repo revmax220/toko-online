@@ -1,137 +1,143 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Toko Online Kita</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kopi Tanjung – Biji Kopi Sangrai Segar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- NAVBAR -->
-    <nav>
-        <div class="wrapper">
-            <div class="logo">
-                <a href="">TOKO KITA</a>
-            </div>
-            <div class="menu">
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#produk">Produk</a></li>
-                    <li><a href="#tentang">Tentang Kami</a></li>
-                    <li><a href="#partner">Partner</a></li>
-                    <li><a href="#contact">Kontak</a></li>
-                    <li><a href="" class="tbl‑one">Daftar</a></li>
-                </ul>
-            </div>
-        </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="#atas" class="logo">Kopi Tanjung</a>
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-button" aria-label="Buka menu">Menu</label>
+
+    <nav class="nav">
+      <a href="#produk">Produk</a>
+      <a href="#keunggulan">Keunggulan</a>
+      <a href="#kontak">Kontak</a>
+      <a href="https://wa.me/6281234567890" class="btn btn-small">Pesan via WhatsApp</a>
     </nav>
+  </header>
 
-    <!-- HOME / BANNER -->
-    <section id="home">
-        <div class="wrapper">
-            <div class="kolom">
-                <p class="deskripsi">Selamat Datang di Toko Kita !!!</p>
-                <h2>Belanja Murah, Cepat, dan Terpercaya !!!</h2>
-                <p>Kami menyediakan berbagai macam barang kebutuhan harian !!!</p>
-                <p>Barang berkualitas dengan harga yang sangat terjangkau !!!</p>
-                <p><a href="#produk" class="tbl‑two">Lihat Produk !!!</a></p>
-            </div>
-            <div class="gambar">
-                <img src="gambar/banner.png" alt="banner toko">
-            </div>
-        </div>
+  <main id="atas">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Kopi disangrai minggu ini, sampai ke rumah minggu ini.</h1>
+        <p>Biji kopi pilihan dari petani Jawa, Sumatra, dan Flores. Setiap kemasan mencantumkan tanggal sangrai, jadi Anda tahu seberapa segar kopinya.</p>
+        <a href="#produk" class="btn">Lihat produk</a>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <span class="hero-card-label">Disangrai</span>
+        <strong>Setiap Senin &amp; Kamis</strong>
+        <span class="hero-card-note">Pesanan sebelum pukul 14.00 dikirim hari yang sama.</span>
+      </div>
     </section>
 
-    <!-- SECTION PRODUK -->
-    <section id="produk">
-        <div class="wrapper">
-            <div class="kolom tengah">
-                <p class="deskripsi">Daftar Produk Unggulan</p>
-                <h2>Produk Kami</h2>
-                <div class="tutor‑list">
-                    <div class="kartu‑tutor">
-                        <img src="IMG_bd8a2d8b-9f86-4cdf-80f6-0af01ad04f34.jpg">
-                        <p>Produk A</p>
-                        <p>Rp 25.000</p>
-                    </div>
-                    <div class="kartu‑tutor">
-                        <img src="gambar/produk2.jpg">
-                        <p>Produk B</p>
-                        <p>Rp 45.000</p>
-                    </div>
-                    <div class="kartu‑tutor">
-                        <img src="gambar/produk3.jpg">
-                        <p>Produk C</p>
-                        <p>Rp 32.000</p>
-                    </div>
-                    <div class="kartu‑tutor">
-                        <img src="gambar/produk4.jpg">
-                        <p>Produk D</p>
-                        <p>Rp 60.000</p>
-                    </div>
-                </div>
+    <!-- PRODUK -->
+    <section class="section" id="produk">
+      <h2>Pilih kopi Anda</h2>
+      <p class="section-intro">Semua harga untuk kemasan 250 gram. Pilih giling halus, sedang, atau kasar saat memesan.</p>
+
+      <div class="product-grid">
+
+        <article class="product">
+          <!-- Ganti div di bawah dengan: <img src="gambar/ijen.jpg" alt="Kopi Arabika Ijen"> -->
+          <div class="product-img img-1">Foto produk</div>
+          <div class="product-body">
+            <span class="roast-date">Sangrai: 7 Des 2026</span>
+            <h3>Arabika Ijen</h3>
+            <p>Asam lembut, aroma jeruk, manis di akhir.</p>
+            <div class="product-footer">
+              <span class="price">Rp 85.000</span>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Arabika%20Ijen" class="btn btn-small">Pesan</a>
             </div>
-        </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-img img-2">Foto produk</div>
+          <div class="product-body">
+            <span class="roast-date">Sangrai: 7 Des 2026</span>
+            <h3>Mandailing</h3>
+            <p>Body tebal, rasa cokelat pekat, pahit seimbang.</p>
+            <div class="product-footer">
+              <span class="price">Rp 78.000</span>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Mandailing" class="btn btn-small">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-img img-3">Foto produk</div>
+          <div class="product-body">
+            <span class="roast-date">Sangrai: 4 Des 2026</span>
+            <h3>Flores Bajawa</h3>
+            <p>Aroma rempah dan kayu manis, cocok untuk susu.</p>
+            <div class="product-footer">
+              <span class="price">Rp 82.000</span>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Flores%20Bajawa" class="btn btn-small">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-img img-4">Foto produk</div>
+          <div class="product-body">
+            <span class="roast-date">Sangrai: 4 Des 2026</span>
+            <h3>Robusta Temanggung</h3>
+            <p>Kuat dan berani, crema tebal untuk espresso.</p>
+            <div class="product-footer">
+              <span class="price">Rp 60.000</span>
+              <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Robusta%20Temanggung" class="btn btn-small">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
     </section>
 
-    <!-- SECTION TENTANG KAMI -->
-    <section id="tentang">
-        <div class="wrapper">
-            <div class="gambar">
-                <img src="gambar/toko.png" alt="toko">
-            </div>
-            <div class="kolom">
-                <p class="deskripsi">Tentang Kami</p>
-                <h2>Siapa Kami ?</h2>
-                <p>Kami adalah toko online yang berkomitmen untuk melayani para pelanggan dengan sepenuh hati !!!</p>
-            </div>
+    <!-- KEUNGGULAN -->
+    <section class="section benefits" id="keunggulan">
+      <h2>Kenapa belanja di sini</h2>
+      <dl class="benefit-list">
+        <div>
+          <dt>Tanggal sangrai di setiap kemasan</dt>
+          <dd>Kopi terbaik diminum 3–21 hari setelah disangrai. Kami tidak menyimpan stok lama.</dd>
         </div>
+        <div>
+          <dt>Pengiriman ke seluruh Indonesia</dt>
+          <dd>Dikirim dengan kemasan berkatup agar aroma tetap terjaga selama perjalanan.</dd>
+        </div>
+        <div>
+          <dt>Ganti rugi jika tidak cocok</dt>
+          <dd>Kopi tidak sesuai selera? Hubungi kami dalam 7 hari, kami carikan penggantinya.</dd>
+        </div>
+      </dl>
     </section>
 
-    <!-- SECTION PARTNER -->
-    <section id="partner">
-        <div class="wrapper">
-            <div class="tengah">
-                <div class="kolom">
-                    <p class="deskripsi">Our Partners</p>
-                    <h2>Partner Pengiriman Kami</h2>
-                    <p>Kami bekerja sama dengan banyak jasa pengiriman terpercaya !!!</p>
-                </div>
-                <div class="partner‑list">
-                    <div class="kartu‑partner">
-                        <img src="gambar/jasa1.png">
-                    </div>
-                    <div class="kartu‑partner">
-                        <img src="gambar/jasa2.png">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  </main>
 
-    <!-- SECTION CONTACT -->
-    <section id="contact">
-        <div class="wrapper">
-            <div class="footer">
-                <div class="footer‑section">
-                    <h4>Toko Kita</h4>
-                    <p>Belanja nyaman dan aman bersama kami !!!</p>
-                </div>
-                <div class="footer‑section">
-                    <h4>Hubungi Kami</h4>
-                    <p>Instagram : @tokokita</p>
-                    <p>Alamat : Surabaya, Jawa Timur</p>
-                    <p>Whatsapp : 0812‑xxxx‑xxxx</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- COPYRIGHT -->
-    <div id="copyright">
-        <div class="wrapper">
-            &copy; 2026 <b>TOKO KITA</b>
-        </div>
+  <!-- FOOTER -->
+  <footer class="footer" id="kontak">
+    <div>
+      <strong>Kopi Tanjung</strong>
+      <p>Jl. Contoh No. 12, Surabaya</p>
     </div>
+    <div>
+      <p>WhatsApp: <a href="https://wa.me/6281234567890">0812-3456-7890</a></p>
+      <p>Email: <a href="mailto:halo@kopitanjung.id">halo@kopitanjung.id</a></p>
+    </div>
+    <p class="copyright">&copy; 2026 Kopi Tanjung</p>
+  </footer>
+
 </body>
 </html>
